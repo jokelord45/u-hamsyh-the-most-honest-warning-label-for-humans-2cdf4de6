@@ -1,0 +1,8 @@
+{
+  "name": "u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6",
+  "version": "1.0.0",
+  "description": "The Most Honest Warning Label for Humans entry: writes one warning label to /output/entry.txt",
+  "license": "MIT",
+  "main": "main.ts",
+  "type": "module"
+}
